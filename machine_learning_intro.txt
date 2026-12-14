@@ -1,0 +1,15 @@
+Machine learning is a branch of artificial intelligence that focuses on building systems that learn from data. Instead of being explicitly programmed, these systems use statistical algorithms to find patterns in data and make predictions.
+
+Supervised learning is the most common type of machine learning. In supervised learning, the algorithm is trained on labeled examples, meaning each input has a known correct output. For example, a spam email filter is trained on emails labeled as "spam" or "not spam" so it can classify new emails.
+
+Unsupervised learning works with data that has no labels. The algorithm must find hidden structure in the data on its own. Common unsupervised tasks include clustering, which groups similar data points together, and dimensionality reduction, which simplifies complex data.
+
+Deep learning is a subset of machine learning that uses neural networks with many layers. These networks can automatically learn complex features from raw data such as images, audio, and text. Deep learning has achieved state-of-the-art results in computer vision, natural language processing, and speech recognition.
+
+Feature engineering is the process of creating new input variables from raw data that help improve model performance. Good feature engineering can often matter more than the choice of algorithm. For example, in a house price prediction task, creating a feature like "age of the house" from the year it was built can be very helpful.
+
+Overfitting happens when a model learns the training data too well, including its noise and random fluctuations, and performs poorly on new, unseen data. Regularization techniques like L1 and L2 penalties help prevent overfitting by discouraging the model from using too many parameters.
+
+The train-validation-test split is a standard practice in machine learning. The training set is used to fit the model, the validation set is used to tune hyperparameters and select the best model, and the test set is used only at the end to estimate final performance.
+
+Cross-validation is a more robust technique than a single train-test split. In k-fold cross-validation, the data is divided into k folds, and the model is trained and validated k times, each time using a different fold as the validation set. This gives a more reliable estimate of model performance.

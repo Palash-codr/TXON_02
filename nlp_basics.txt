@@ -1,0 +1,15 @@
+Natural language processing (NLP) is a field of computer science that deals with the interaction between computers and human language. NLP systems can read, interpret, and derive meaning from text, as well as generate human-like language responses.
+
+Text preprocessing is a critical first step in any NLP pipeline. It typically involves tokenization (splitting text into words or subwords), lowercasing, removing punctuation and stop words, and lemmatization (reducing words to their base form). For example, "running" would be lemmatized to "run".
+
+Part-of-speech (POS) tagging is the task of identifying the grammatical category of each word in a sentence. For instance, in the sentence "The dog barks loudly," "The" is a determiner, "dog" is a noun, "barks" is a verb, and "loudly" is an adverb. POS tagging is useful for syntactic parsing and machine translation.
+
+Named entity recognition (NER) is the task of identifying and classifying entities in text into predefined categories such as person names, organization names, locations, dates, and monetary amounts. For example, in the sentence "Dr. Smith works at Google in New York," NER would identify "Dr. Smith" as a person, "Google" as an organization, and "New York" as a location.
+
+Sentiment analysis is the process of determining the emotional tone behind a piece of text. A sentiment analysis system might classify a review as positive, negative, or neutral. This is widely used in customer feedback analysis, social media monitoring, and product review summarization.
+
+Word embeddings are vector representations of words that capture semantic meaning. In a word embedding space, words with similar meanings are closer together. For example, "king" and "queen" are close to each other, while "king" minus "male" plus "female" gives approximately "queen". Popular embedding models include Word2Vec, GloVe, and fastText.
+
+Question answering systems use NLP to understand a user's question, retrieve relevant context from a knowledge base, and generate a natural language answer. A common approach is to use a retriever to find relevant passages and a generator to produce the answer, a method known as retrieval-augmented generation (RAG).
+
+Language models like GPT and BERT have revolutionized NLP by learning rich contextual representations of language. GPT-style models use a decoder-only architecture to predict the next token, making them powerful at text generation. BERT-style models use a bidirectional encoder and are excellent at understanding context within a sentence.
